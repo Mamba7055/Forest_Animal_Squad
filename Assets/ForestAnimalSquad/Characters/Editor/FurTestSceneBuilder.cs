@@ -46,7 +46,7 @@ namespace ForestAnimalSquad.EditorTools
 
             string scenePath = AssetDatabase.GenerateUniqueAssetPath(OutputFolder + "/FurTest.unity");
             EditorSceneManager.SaveScene(EditorSceneManager.GetActiveScene(), scenePath);
-            Debug.Log($"{scenePath} 을 만들었습니다. 털 겹은 Play 를 눌러야 보입니다.");
+            Debug.Log($"{scenePath} 을 만들었습니다. 거리별 겹 전환은 Play 중에만 동작합니다.");
         }
 
         static Texture2D LoadNoise()
